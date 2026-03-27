@@ -1,0 +1,79 @@
+JH Group Mobile App - Resume Content
+
+Project Title:
+JH Group Cleaning Services Mobile App
+
+Short Resume Summary:
+Developed a React Native mobile application for JH Group Cleaning Services to manage daily business operations including scheduling, quotations, customer management, stock orders, document access, revenue tracking, expense monitoring, and job time tracking.
+
+One-Line Resume Version:
+Built a business operations mobile app in React Native for scheduling, quotations, contacts, time tracking, revenue insights, and document workflows using Redux Toolkit and REST APIs.
+
+2-3 Line Resume Version:
+Built and maintained a React Native mobile app for JH Group Cleaning Services that streamlined operational workflows such as job scheduling, customer and quote management, stock ordering, document access, and performance tracking. Integrated multiple REST APIs, Redux Toolkit state management, AsyncStorage-based session handling, and dashboard/reporting features to support day-to-day franchise operations.
+
+Resume Bullet Points:
+- Developed a cross-platform mobile application using React Native for business operations, scheduling, quotations, customer management, and job tracking.
+- Implemented scalable state management using Redux Toolkit with async thunks and modular slices for multiple business domains.
+- Integrated REST APIs using Axios for authentication, schedules, quotations, invoices, stock orders, documents, profit and loss data, and user profile workflows.
+- Built authenticated navigation flows using React Navigation with login, password reset, protected routes, and drawer-based feature access.
+- Implemented job time-tracking workflows with timer management, local persistence, and review submission for completed jobs.
+- Added dashboard features for revenue insights, schedules, reminders, invoice visibility, and operational reporting.
+- Used AsyncStorage for session persistence, token handling, notification state, and active job tracking.
+- Worked with native Android/iOS React Native setup, third-party libraries, PDF viewing, contact permissions, image uploads, and chart-based UI components.
+- Structured the application into reusable components, feature-based folders, and shared utility/style layers to improve maintainability.
+
+Tech Stack:
+React Native, React, Redux Toolkit, React Navigation, Axios, AsyncStorage, Android, iOS, JavaScript, Lottie, React Native Paper
+
+Skills You Can Mention:
+- Mobile App Development
+- Cross-Platform Development
+- React Native
+- Redux Toolkit
+- REST API Integration
+- State Management
+- Authentication Flow
+- AsyncStorage
+- Dashboard Development
+- Time Tracking Systems
+- Business Workflow Automation
+
+ATS-Friendly Keywords:
+React Native, Mobile Application Development, Redux Toolkit, API Integration, Authentication, AsyncStorage, Scheduling System, Customer Management, Quote Management, Invoice Tracking, Time Tracking, Dashboard, Cross-Platform App Development
+
+Interview Explanation:
+This project was a business operations app for a cleaning services company. It helped manage customer records, quotes, schedules, expenses, documents, stock orders, and job execution from a single mobile app. My work involved frontend implementation, API integration, state management, navigation setup, and workflow handling for operational modules.
+
+Simple Hindi Version:
+Maine JH Group ke liye React Native me ek business operations mobile app banayi/maintain ki jisme login, customer management, quotations, scheduling, stock order, documents, dashboard reporting aur job time tracking jaise features the. Is project me maine API integration, Redux state management, navigation flow aur reusable UI components par kaam kiya.
+
+Best Resume Bullet Set:
+- Built a React Native mobile app to manage scheduling, quotations, contacts, expenses, documents, and operational workflows.
+- Integrated multiple backend APIs and implemented Redux Toolkit for scalable application state management.
+- Developed secure login/session flows, dashboard reporting features, and time-tracking modules for field operations.
+
+If You Want To Show Mid-Level Ownership:
+- Led development and enhancement of a React Native business operations app used for scheduling, customer workflows, revenue visibility, and field job tracking.
+- Designed modular feature architecture with reusable components, centralized Redux state, and integrated API-driven business workflows.
+
+If You Want To Keep It Short In Resume:
+JH Group Cleaning Services Mobile App - React Native
+Built a mobile business operations app with scheduling, quotations, CRM-style contact handling, revenue tracking, document management, and job time tracking using React Native, Redux Toolkit, and REST APIs.
+
+Number-Based ATS Resume Points:
+- Built and maintained a cross-platform React Native mobile app covering 10+ business workflows, including scheduling, quotations, contacts, invoices, expenses, stock orders, documents, revenue reporting, and job tracking.
+- Implemented Redux Toolkit architecture with 40+ async API integrations and 40+ slices, enabling modular state management across customer, scheduling, finance, document, and reporting features.
+- Developed protected React Navigation flows across 40+ mobile screens, supporting authenticated access to dashboards, quick-create modules, operational views, and profile workflows.
+- Engineered a dashboard bootstrap process that loaded 20+ datasets at login, centralizing schedules, customers, invoices, Xero quotes, branding, hazards, documents, and financial reports in one app.
+- Built job time-tracking and completion workflows with AsyncStorage persistence using 5+ storage keys for session recovery, active-job continuity, notification state, and timer tracking.
+- Created 25+ reusable UI components for headers, alerts, dropdowns, timers, calendars, modals, and shared interaction patterns, improving consistency and reducing repeated development effort.
+- Integrated 40+ REST-driven business operations across scheduling, quotations, invoices, expenses, stock, tutorials, profile management, and document workflows.
+- Supported 2 mobile platforms, Android and iOS, with native React Native setup, PDF viewing, image uploads, contact permissions, and chart-based reporting interfaces.
+- Delivered accounting-connected workflows with Xero integration for 4+ finance operations, including quote sync, quote serial updates, invoice visibility, and token-expiry handling.
+- Consolidated 10+ operational modules into a single mobile app, reducing dependency on fragmented manual tools for franchise-level daily operations.
+
+Short Premium Version:
+- Built a React Native mobile app consolidating 10+ cleaning business workflows into a single operational platform for scheduling, quotations, CRM, invoices, expenses, and job tracking.
+- Implemented scalable Redux Toolkit architecture with 40+ API modules, 40+ slices, and 20+ dashboard data loads to support finance, documents, scheduling, and reporting workflows.
+- Developed authenticated navigation across 40+ screens and 25+ reusable components, improving maintainability, feature consistency, and delivery speed across Android and iOS.

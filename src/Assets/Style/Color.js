@@ -1,0 +1,183 @@
+export const Colors = {
+  // Theme & Primary Colors
+  theme_background: '#D1D1FFFF',
+  theme_background_dark: '#8648cf',
+  headerDarkIcon: '#8648cf',
+  Icon_theme_background_dark: '#8648cf',
+  blue_theme_Color: '#4050DAFF',
+  pink_theme_color: '#ef1a30',
+  black_bg_Theme: '#000000F5',
+  grey_bg_Color: '#1c1c1c',
+  active_grey_bg_Color: '#141414FF',
+  sidebar_Active_grey: '#3D3D3DFF',
+
+  // Neon Colors
+  Neon_Lavender_theme_Color: '#C493FF',
+  Neon_Pink_Theme_Color: '#ff00b4',
+  Neon_Blue_Theme_Color: '#1685f8',
+  Neon_SkyBlue_Theme_color: '#AFFF33',
+
+  // Background & Screen Colors
+  second_alice_Blue_color: '#f1f5ff',
+  bg_screen: '#fbfbfb',
+  bgwhite: '#fff',
+  input_bg_color: '#F3F3F3',
+  anti_flash_white_color: '#F2F2F2',
+  anti_flash_white_color_two: '#F1F1F1',
+  bg_rgb_anti_flash_Color: 'rgba(243, 243, 243, 0.64)',
+  bright_gray_color: '#EAEAEA',
+  bright_Gray_ed_color: '#EDEDED',
+  cultured_color: '#F5F5F5',
+  cultured_f4_color: '#F4F4F4',
+  cultured_f6f6f6_color: '#F6F6F6',
+  lotion_color: '#FCFCFCs',
+  ghost_white_color: '#F9FEFF',
+  floral_white_color: '#FFFCEF',
+  seashell_color: '#FFF5EE',
+  ivory_color: '#FFFFF0',
+  gainsboro_color: '#DEDEDE',
+
+  // Text Colors
+  text_color: '#465467',
+  black_text_color: '#000',
+  white_text_color: '#fff',
+  gray_text_color: '#707070',
+  search_text_color: '#4F4F4F',
+  address_text_color: '#B2B2B2',
+
+  // Shadow, Border & Icon Colors
+  box_shadow_color: '#000',
+  border_color: '#C8C8C8',
+  white_Icon_Color: '#ffffff',
+  close_icon_color: '#046665',
+  filterIcon: '#47E62B',
+
+  // Button Colors
+  btn_open_bgcolor: '#F194FF',
+  btn_close_bgcolor: '#2196F3',
+
+  // Input Text Colors
+  input_text_color: 'rgba(0, 0, 0, 0.54)',
+  rbg_black_color: 'rgba(0, 0, 0, 0.54)',
+
+  // Red, Orange & Warm Tones
+  bg_red: 'red',
+  text_red: 'red',
+  mandarin_color: '#F8774A',
+  international_orange_color: '#B93C31',
+  red_crayola_color: '#F02559',
+  lava_color: '#C81917',
+  ogre_odor_color: '#FF4B3A',
+  coral_color: '#FF855D',
+  bittersweet_color: '#FE7B5F',
+  vivid_tangerine_color: '#FCA384',
+  cinnabar_color: '#E34234',
+  russet_color: '#80461B',
+  burnt_sienna_color: '#E97451',
+  sepia_color: '#704214',
+  auburn_color: '#A52A2A',
+  spanish_orange_color: '#EE6100',
+  orange_ryb_color: '#F1A000',
+  orange_color: '#FFA500',
+  tomato_color: '#FF6347',
+  firebrick_color: '#B22222',
+
+  // Yellow & Gold Tones
+  tincolor: '#ffcc5b',
+  dandelion_crayola_color: '#F8DE73',
+  banana_Yellow_color: '#DAB204FF',
+  amber_color: '#FFC000',
+  maximum_yellow_red_color: '#E6B64E',
+  goldenrod_color: '#DAA520',
+  wheat_color: '#F5DEB3',
+  champagne_color: '#F7E7CE',
+
+  // Green Tones
+  Color: '#079D49',
+  green_color: 'green',
+  jungle_green_color: '#29AB87',
+  moss_green_color: '#8A9A5B',
+  ocean_Green_color: '#51B698',
+  emerald_color: '#50C878',
+  mint_color: '#3EB489',
+  medium_spring_green_color: '#00FA9A',
+  lime_color: '#00FF00',
+  teal_color: '#008080',
+  olive_color: '#808000',
+
+  // Blue Tones
+  blue_crayola_color: '#1A73EA',
+  powder_blue_color: '#B7E3DD',
+  dodger_blue_color: '#1E90FF',
+  deep_sky_blue_color: '#00BFFF',
+  cornflower_blue_color: '#6495ED',
+  royal_blue_color: '#4169E1',
+  metallic_blue_color: '#395185',
+  blue_yonder_color: '#4267B2',
+  steel_blue_color: '#4682B4',
+  cadet_blue_color: '#5F9EA0',
+  midnight_blue_color: '#191970',
+  persian_blue_color: '#1C39BB',
+  azure_color: '#007FFF',
+
+  // Purple & Violet Tones
+  indigo_color: '#52006A',
+  deep_koamaru_color: '#2E3A59',
+  plum_color: '#DDA0DD',
+  periwinkle_color: '#CCCCFF',
+  orchid_color: '#DA70D6',
+  thistle_color: '#D8BFD8',
+  slate_blue_color: '#6A5ACD',
+  lavender_color: '#E6E6FA',
+  magenta_color: '#FF00FF',
+  purple_color: '#008000',
+
+  // Neutral Grays
+  gray_html_color: '#7D7D7D',
+  granite_Gray_color: '#616161',
+  granite_gray_6767_color: '#676767',
+  sonic_silver_color: '#797979',
+  sonic_silver_color_two: '#757575',
+  spanish_gray_color: '#9E9E9E',
+  spanish_gray_999_color: '#999999',
+  philippine_silver_color: '#B3B3B3',
+  philippine_gray_color: '#8D8D8D',
+  old_silver_color: '#828282',
+  quick_silver_color: '#A7A7A7',
+  silver_sand_color: '#C5C5C5',
+  silver_sand_color: '#C4C4C4',
+  smoky_black_color: '#0F0C0C',
+  eerie_black_color: '#1c1c1c',
+  rich_black_fogra_color: '#030303',
+  vampire_black_color: '#050505',
+  charcol_color: '#333333',
+  taupe_color: '#483C32',
+  sandstone_color: '#786D5F',
+
+  // Other Named Colors
+  blush_color: '#DE5D83',
+  rose_color: '#FF007F',
+  aquamarine_color: '#6AF0E0',
+  light_coral_color: '#F08080',
+  salmon_color: '#FA8072',
+  cinnabar_color: '#E34234',
+
+  // Miscellaneous
+  message_color: '#c2c0c0',
+  rating_color: '#c8c7c8',
+  lumber_color: '#FFDFD4',
+  brown_yellow_color: '#D29360',
+  beige_color: '#F5F5DC',
+  alice_blue_color: '#F0F8FF',
+  celeste_color: '#B2FFFF',
+  rgba_gray_color: 'rgba(255, 255, 255, 0.7)',
+  color_rgb_color: 'rgba(255, 255, 255, 0.6)',
+
+  // Social Media Colors
+  facebook_logo_color: '#4267B2',
+  instagram_logo_color: '#E1306C',
+  twitter_logo_color: '#1DA1F2',
+  gmail_color: '#4285F4',
+};
+
+export default Colors;
